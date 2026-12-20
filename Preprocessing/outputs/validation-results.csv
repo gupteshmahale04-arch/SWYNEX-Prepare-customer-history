@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Dataset should be accepted,Dataset accepted successfully,PASS,T01: Normal dataset validation output
+T02,Missing or empty input,Empty dataset should be rejected,Dataset is empty or missing!,PASS,T02: Empty DataFrame rejection output
+T03,Constraint violation,Negative tenure should be rejected,Negative tenure detected!,PASS,T03: Negative tenure rejection output
