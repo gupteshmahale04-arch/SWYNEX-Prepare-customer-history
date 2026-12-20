@@ -1,0 +1,7 @@
+feature_name
+contract_encoder__contract_Annual
+contract_encoder__contract_Monthly
+contract_encoder__contract_Quarterly
+numerical__tenure_months
+numerical__monthly_charge
+numerical__tickets
