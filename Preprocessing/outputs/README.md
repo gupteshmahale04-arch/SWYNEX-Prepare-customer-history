@@ -76,6 +76,9 @@ without timestamps or transaction identifiers.
 The monthly_charge currency is not specified
 in the supplied data dictionary.
 
+### ipynb
+ - Task_01_Prepare_Customer_History.ipynb
+
 ### Outputs
 
 - cleaned_customer_history.csv
