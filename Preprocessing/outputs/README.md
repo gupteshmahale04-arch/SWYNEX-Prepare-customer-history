@@ -1,7 +1,7 @@
 
 # Customer History Preparation
 
-## Data Science Internship – Task 01
+## Task 01
 
 ### Project Overview
 
