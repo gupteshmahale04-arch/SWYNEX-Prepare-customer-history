@@ -1,11 +1,5 @@
 
-# INTERNSHIP PROJECT REPORT
-
-## Project Title
-Prepare Customer History
-
-## Internship
-Data Science Internship
+# Prepare Customer History
 
 ## Project Objective
 Prepare a synthetic customer dataset for a
