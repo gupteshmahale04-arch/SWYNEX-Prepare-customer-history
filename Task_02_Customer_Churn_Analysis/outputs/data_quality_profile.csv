@@ -1,0 +1,7 @@
+column,dtype,missing_count,unique_values
+customer_id,object,0,8
+tenure_months,int64,0,58
+monthly_charge,int64,0,150
+tickets,int64,0,9
+contract,object,0,3
+churn,int64,0,2

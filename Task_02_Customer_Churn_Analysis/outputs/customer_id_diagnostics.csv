@@ -1,0 +1,9 @@
+customer_id,record_count,distinct_churn_labels,churned_records,churn_label_consistent
+CUSTOMER-001,20,2,7,False
+CUSTOMER-002,20,2,6,False
+CUSTOMER-003,20,2,1,False
+CUSTOMER-004,20,2,6,False
+CUSTOMER-005,20,2,3,False
+CUSTOMER-006,20,2,3,False
+CUSTOMER-007,20,2,2,False
+CUSTOMER-008,20,2,4,False

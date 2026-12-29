@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept,Accepted,PASS,validate_dataset() result
+T02,Empty input,Reject,Rejected: Dataset is empty.,PASS,validate_dataset() result
+T03,Constraint violation: negative tenure,Reject,Rejected: tenure_months contains negative values.,PASS,validate_dataset() result
+T04,Constraint violation: churn outside 0/1,Reject,Rejected: churn must contain only 0 and 1.,PASS,validate_dataset() result
+T05,Missing required value,Reject,Rejected: Missing values found in required fields.; tickets contains non-finite values.,PASS,validate_dataset() result

@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept,Accepted,PASS,Input validation output
+T02,Missing or empty input,Reject,Rejected,PASS,Empty input test
+T03,Constraint violation: negative tenure,Reject,Rejected,PASS,Negative tenure test
+T04,Invalid churn label,Reject,Rejected,PASS,Invalid churn test
+V01,Tenure group totals reconcile to input,160,160,PASS,churn_by_tenure.csv
+V02,Ticket group totals reconcile to input,160,160,PASS,churn_by_ticket_count.csv
+V03,Combined group totals reconcile to input,160,160,PASS,churn_by_tenure_and_tickets.csv

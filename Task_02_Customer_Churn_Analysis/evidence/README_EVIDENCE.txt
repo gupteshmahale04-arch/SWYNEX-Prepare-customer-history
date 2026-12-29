@@ -1,0 +1,1 @@
+Generated chart images are stored in this folder. After executing the notebook in Google Colab, add screenshots of the actual validation test outputs and final validation summary here. Do not treat the chart images as screenshots of executed notebook validation cells.

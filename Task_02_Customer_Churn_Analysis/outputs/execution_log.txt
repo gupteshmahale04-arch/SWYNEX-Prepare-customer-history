@@ -1,0 +1,52 @@
+Dataset shape: (160, 6)
+Columns: ['customer_id', 'tenure_months', 'monthly_charge', 'tickets', 'contract', 'churn']
+
+Data dictionary:
+         field      example                          meaning_or_unit
+   customer_id CUSTOMER-001   Synthetic identifier; preserve as text
+ tenure_months           52  Tenure months; fictional practice value
+monthly_charge          736 Monthly charge; fictional practice value
+       tickets            1        Tickets; fictional practice value
+      contract      Monthly       Contract; fictional practice value
+         churn            1          Churn; fictional practice value
+
+Input validation: PASS
+
+Analysis completed.
+Overall churn summary:
+ total_records  churned_records  not_churned_records  overall_churn_rate_pct
+           160               32                  128                    20.0
+
+Churn by tenure:
+ tenure_group  total_records  churned_records  churn_rate_pct
+(0.999, 15.0]             42               13           30.95
+ (15.0, 27.5]             38                8           21.05
+ (27.5, 47.0]             41                4            9.76
+ (47.0, 60.0]             39                7           17.95
+
+Churn by exact ticket count:
+ tickets  total_records  churned_records  churn_rate_pct
+       0             19                3           15.79
+       1             24                5           20.83
+       2             17                1            5.88
+       3             18                3           16.67
+       4             15                4           26.67
+       5             19                4           21.05
+       6             16                6           37.50
+       7             15                3           20.00
+       8             17                3           17.65
+
+Validation cases:
+test_id                                test_case expected observed pass_fail                        evidence
+    T01                             Normal input   Accept Accepted      PASS         Input validation output
+    T02                   Missing or empty input   Reject Rejected      PASS                Empty input test
+    T03    Constraint violation: negative tenure   Reject Rejected      PASS            Negative tenure test
+    T04                      Invalid churn label   Reject Rejected      PASS              Invalid churn test
+    V01   Tenure group totals reconcile to input      160      160      PASS             churn_by_tenure.csv
+    V02   Ticket group totals reconcile to input      160      160      PASS       churn_by_ticket_count.csv
+    V03 Combined group totals reconcile to input      160      160      PASS churn_by_tenure_and_tickets.csv
+
+Outputs: /mnt/data/Task_02_Customer_Churn_Analysis/outputs
+Charts: /mnt/data/Task_02_Customer_Churn_Analysis/evidence
+
+STDERR:
